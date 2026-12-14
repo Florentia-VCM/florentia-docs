@@ -1,0 +1,55 @@
+site_name: Florentia
+site_description: Plan your 3DXChat club nights with DJs and bands, right in Discord.
+copyright: Florentia
+theme:
+  name: material
+  custom_dir: overrides
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - announce.dismiss
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: pink
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: deep purple
+      accent: pink
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  icon:
+    logo: material/flower
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+extra_css:
+  - assets/extra.css
+nav:
+  - Home: index.md
+  - Getting started:
+      - Install Florentia: getting-started/install.md
+      - Set up your room: getting-started/your-room.md
+  - Guides:
+      - Server owners: guides/server-owners.md
+      - Room owners: guides/room-owners.md
+      - Manager Panel: guides/manager-panel.md
+      - DJs and bands: guides/artists.md
+  - FAQ: faq.md
+  - Privacy: privacy.md
+use_directory_urls: false
